@@ -70,3 +70,26 @@ Open `index.html` in your browser to view the portfolio.
 
 You can also use the **Live Server** extension in Visual Studio Code for a better development experience.
 
+## 📁 Project Structure
+
+```text
+GTS-PORTFOLIO/
+│
+├── CSS/
+│   └── style.css
+│
+├── images/
+│   ├── About Section.png
+│   ├── gtech image.png
+│   ├── icon.png
+│   ├── pharmaceutical image.png
+│   └── Profile image.png
+│
+├── GTS PORTFOLIO.code-workspace
+├── index.html
+├── portfolio-preview.png.png
+├── README.md
+└── script.js
+```
+
+
