@@ -10,8 +10,7 @@ This project represents my practical experience with frontend web development, u
 
 ## 🖼️ Preview
 
-![GTS Portfolio Homepage](portfolio-preview.png)
-
+![GTS Portfolio Homepage](portfolio-preview.png.png)
 
 
 ## ✨ Features
@@ -53,3 +52,44 @@ While building this project, I gained practical experience in:
 - Deploying a website using Netlify.
 
 This project helped me strengthen my frontend development fundamentals and understand how different web technologies work together.
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/gtsofficial/GTS-PORTFOLIO.git
+```
+### 2. Open the project folder
+
+Open the downloaded project folder in **Visual Studio Code**.
+
+### 3. Run the website
+
+Open `index.html` in your browser to view the portfolio.
+
+You can also use the **Live Server** extension in Visual Studio Code for a better development experience.
+
+## 📁 Project Structure
+
+```text
+GTS-PORTFOLIO/
+│
+├── CSS/
+│   └── style.css
+│
+├── images/
+│   ├── About Section.png
+│   ├── gtech image.png
+│   ├── icon.png
+│   ├── pharmaceutical image.png
+│   └── Profile image.png
+│
+├── GTS PORTFOLIO.code-workspace
+├── index.html
+├── portfolio-preview.png.png
+├── README.md
+└── script.js
+```
+
+
