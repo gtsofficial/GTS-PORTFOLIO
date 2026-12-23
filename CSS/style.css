@@ -228,6 +228,10 @@ section {
     color: #050505;
 }
 
+.hero-buttons .github-link{
+    margin-top: 20px;
+}
+
 /* Hero animations */
 
 @keyframes heroFadeUp {
@@ -905,6 +909,12 @@ footer p {
 
     .skills-container {
         max-width: 420px;
+    }
+}
+
+@media (max-width:589px){
+    .hero-buttons .github-link{
+        margin-top: 2px;
     }
 }
 
